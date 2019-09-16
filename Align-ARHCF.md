@@ -8,6 +8,11 @@ The light goes the following way:
 * ARHCF
 * Scattering Nano Particle
 * Imaging System
-  * A) Standard Microscope
-  * B) Andor Zyla Spectrometer
-    * asdf
+  * Standard Microscope
+  * Andor Zyla Spectrometer
+    * Objective
+    * Beam Walk
+    * Aperture Slit
+    * Grating
+    * Focusing unit
+    * Camera
